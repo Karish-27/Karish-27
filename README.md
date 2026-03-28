@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Full-stack developer focused on building scalable, high-performance web applications<br>🚀 Currently working on modern SaaS platforms and real-world web solutions<br>🤝 Open to collaborating on impactful projects and innovative ideas<br>🛠️ Tech stack: MongoDB, Express.js, React, Node.js, Next.js, TypeScript, JavaScript<br>⚡ Tools & libraries: GSAP, Framer Motion, Tailwind CSS<br>🗄️ Backend & DB: REST APIs, MongoDB, basic system architecture<br>💬 Ask me about full-stack development, performance optimization, and clean UI<br>⚡ Fun fact: I enjoy turning complex ideas into simple, fast, and user-friendly products
+💻 Full-stack developer focused on building scalable, high-performance web applications<br>🚀 Worked on modern SaaS platforms and real-world web solutions<br>🤝 Open to collaborating on impactful projects and innovative ideas<br>🛠️ Tech stack: MongoDB, Express.js, React, Node.js, Next.js, TypeScript, JavaScript<br>⚡ Tools & libraries: GSAP, Framer Motion, Tailwind CSS<br>🗄️ Backend & DB: REST APIs, MongoDB, basic system architecture<br>💬 Ask me about full-stack development, performance optimization, and clean UI<br>⚡ Fun fact: I enjoy turning complex ideas into simple, fast, and user-friendly products
 
 
 ## 🌐 Socials:
